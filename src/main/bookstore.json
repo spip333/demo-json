@@ -1,0 +1,53 @@
+{
+  "bookstore": {
+    "name": "Classic Pages Bookstore",
+    "location": "Downtown",
+    "founded": 2010,
+    "books": [
+      {
+        "id": 1,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "isbn": "978-0743273565",
+        "genre": "Fiction",
+        "year": 1925,
+        "price": 12.99,
+        "quantity": 15,
+        "description": "A classic American novel set in the Jazz Age"
+      },
+      {
+        "id": 2,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "isbn": "978-0061120084",
+        "genre": "Fiction",
+        "year": 1960,
+        "price": 14.99,
+        "quantity": 12,
+        "description": "A gripping tale of racial injustice and childhood innocence"
+      },
+      {
+        "id": 3,
+        "title": "1984",
+        "author": "George Orwell",
+        "isbn": "978-0451524935",
+        "genre": "Dystopian",
+        "year": 1949,
+        "price": 13.99,
+        "quantity": 10,
+        "description": "A chilling novel about totalitarianism and surveillance"
+      },
+      {
+        "id": 4,
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "isbn": "978-0141439518",
+        "genre": "Romance",
+        "year": 1813,
+        "price": 11.99,
+        "quantity": 20,
+        "description": "An elegant romance novel about love and social class in Georgian England"
+      }
+    ]
+  }
+}

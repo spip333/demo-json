@@ -1,0 +1,22 @@
+{
+  "name": "demo-json",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/main/test.ts",
+    "dev": "ts-node src/main/test.ts",
+    "test": "ts-node src/main/test.ts",
+    "list": "ts-node src/main/list.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jquery": "^4.0.0",
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
